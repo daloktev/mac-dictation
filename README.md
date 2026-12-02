@@ -304,6 +304,6 @@ rm -rf ~/.local/share/whisper ~/Library/Caches/dictate
 
 ## Предложить изменение
 
-Pull request — в ветку `develop`; `master` — стабильная версия. Перед PR стоит прогнать проверку
+Pull request — в ветку `main`. Перед PR стоит прогнать проверку
 без микрофона из раздела «Установка» и пару настоящих диктовок. Свой словарь (`prompt.local.txt`)
 в PR не попадает — он в `.gitignore`.
