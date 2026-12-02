@@ -1,0 +1,9 @@
+# Подсказка для whisper: модель продолжает этот текст, поэтому берёт из него словарь и стиль.
+# Термины латиницей, пунктуация как надо — так и будет распознавать. Строки с # не передаются.
+# Модель видит только последние 224 токена, начало молча отбрасывает: важные слова — в конце.
+# Это общий словарь. Свой положи в prompt.local.txt рядом (в git он не попадает) — он заменит этот.
+# Проверить длину: ./dictate.sh tokens
+Обсуждаем задачу в Jira, потом делаем pull request в GitHub, проходим ревью и выкатываем релиз.
+Slack, Telegram, Zoom, Notion, Confluence, Google Docs, Figma, Excel, PowerPoint.
+Docker, Kubernetes, PostgreSQL, Redis, Kafka, API, JSON, YAML, CI/CD, DevOps, backend, frontend.
+Python, Go, JavaScript, TypeScript, React, GitLab, VS Code, IntelliJ, ChatGPT, Claude, macOS, iPhone.
