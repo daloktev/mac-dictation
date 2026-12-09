@@ -12,6 +12,7 @@
 set -euo pipefail
 
 export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH" # Hammerspoon запускает без PATH из zsh
+export LANG="${LANG:-en_US.UTF-8}" # без LANG pbcopy читает UTF-8 как Mac Cyrillic — в буфер попадают крокозябры
 
 DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 MODELS="$HOME/.local/share/whisper"
